@@ -14,20 +14,38 @@
         <div class="container">
             <nav class="nav" aria-label="Main navigation">
                 <a href="#home" class="logo-text">Vishal Boora</a>
-                <ul class="navl">
+                <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                </button>
+                <button class="nav-backdrop" type="button" aria-label="Close navigation menu" tabindex="-1"></button>
+                <ul class="navl" id="primary-navigation">
+                    <li class="nav-drawer-header">
+                        <span>Explore</span>
+                        <button class="menu-close" type="button" aria-label="Close navigation menu">
+                            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                        </button>
+                    </li>
                     <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
                     <li><a href="#experience">Experience</a></li>
                     <li><a href="#portfolio">Projects</a></li>
                     <li><a href="#certifications">Certifications</a></li>
                     <li><a href="#contact">Contact</a></li>
-                    <i class="fa-solid fa-x" aria-label="Close navigation"></i>
+                    <li class="nav-drawer-footer">
+                        <span>Have a project in mind?</span>
+                        <a href="#contact">Let's talk <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </li>
                 </ul>
-                <i class="fa-sharp fa-solid fa-bars" aria-label="Open navigation"></i>
             </nav>
+            <div class="hero-topline">
+                <p class="hero-role">Software Developer · Browser Automation · CRM Integrations</p>
+                <div class="hero-contact-cta">
+                    <span>Have a project in mind?</span>
+                    <a href="#contact">Let's talk <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+            </div>
             <div class="hero">
                 <div class="hero-text">
-                    <p>Software Developer · Browser Automation · CRM Integrations</p>
                     <h1>Automating workflows.<br><span>Building useful software.</span></h1>
                     <p class="hero-summary">I'm Vishal, building web-scraping and browser-automation tools and connecting CRM platforms. Previously, I contributed to production ERP applications using React, TypeScript, and FastAPI.</p>
                     <div class="hero-actions">
@@ -47,7 +65,7 @@
             <div class="container">
                 <div class="row">
                     <div class="col1">
-                        <img src="user.jpeg" alt="Vishal Boora">
+                        <img src="user..png" alt="Vishal Boora">
                     </div>
                     <div class="col2">
                         <p class="eyebrow">A little about me</p>

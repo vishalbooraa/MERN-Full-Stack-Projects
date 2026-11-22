@@ -17,21 +17,40 @@ tabButtons.forEach((button, index) => {
 
 // ---------------------------responsive--------------------------
 
-let menu=document.querySelector(".fa-sharp")
-let closemenu=document.querySelector(".fa-x")
-let navl=document.querySelector(".navl")
-menu.addEventListener("click",()=>{
-    navl.style.right="0";
+const nav = document.querySelector(".nav");
+const menuToggle = document.querySelector(".menu-toggle");
+const menuClose = document.querySelector(".menu-close");
+const navBackdrop = document.querySelector(".nav-backdrop");
+const navLinks = document.querySelectorAll(".navl a");
+
+function setMenuOpen(isOpen, restoreFocus = false) {
+    nav.classList.toggle("menu-open", isOpen);
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    document.body.classList.toggle("menu-open", isOpen);
+
+    if (restoreFocus) {
+        (isOpen ? menuClose : menuToggle).focus();
+    }
+}
+
+menuToggle.addEventListener("click", () => setMenuOpen(true, true));
+menuClose.addEventListener("click", () => setMenuOpen(false, true));
+navBackdrop.addEventListener("click", () => setMenuOpen(false, true));
+
+navLinks.forEach((link) => {
+    link.addEventListener("click", () => setMenuOpen(false));
 });
 
-closemenu.addEventListener("click",()=>{
-    navl.style.right="-280px";
+document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && nav.classList.contains("menu-open")) {
+        setMenuOpen(false, true);
+    }
 });
 
-navl.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => {
-        navl.style.right = "-280px";
-    });
+window.matchMedia("(min-width: 933px)").addEventListener("change", (event) => {
+    if (event.matches) {
+        setMenuOpen(false);
+    }
 });
 
 const revealElements = document.querySelectorAll(
