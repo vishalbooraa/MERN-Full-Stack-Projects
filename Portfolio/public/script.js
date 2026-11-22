@@ -22,11 +22,22 @@ const menuToggle = document.querySelector(".menu-toggle");
 const menuClose = document.querySelector(".menu-close");
 const navBackdrop = document.querySelector(".nav-backdrop");
 const navLinks = document.querySelectorAll(".navl a");
+let menuCloseTimer;
 
 function setMenuOpen(isOpen, restoreFocus = false) {
+    window.clearTimeout(menuCloseTimer);
+    nav.classList.remove("menu-closing");
+    const wasOpen = nav.classList.contains("menu-open");
     nav.classList.toggle("menu-open", isOpen);
     menuToggle.setAttribute("aria-expanded", String(isOpen));
     document.body.classList.toggle("menu-open", isOpen);
+
+    if (!isOpen && wasOpen && window.matchMedia("(max-width: 932px)").matches) {
+        nav.classList.add("menu-closing");
+        menuCloseTimer = window.setTimeout(() => {
+            nav.classList.remove("menu-closing");
+        }, 280);
+    }
 
     if (restoreFocus) {
         (isOpen ? menuClose : menuToggle).focus();
