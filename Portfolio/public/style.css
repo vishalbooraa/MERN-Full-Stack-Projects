@@ -1165,6 +1165,10 @@ input,textarea{
         overflow-x: clip;
     }
 
+    body {
+        overflow-x: clip;
+    }
+
     body.menu-open {
         overflow: hidden;
     }
@@ -1397,6 +1401,14 @@ input,textarea{
     .about .col1,
     .about .col2 {
         min-width: 0;
+    }
+
+    .about .col1 img {
+        width: min(100%, 340px);
+        height: auto;
+        max-height: 600px;
+        margin: 0 auto;
+        object-fit: contain;
     }
 }
 
