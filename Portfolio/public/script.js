@@ -1,33 +1,17 @@
-let title1=document.querySelector(".about-title1")
-let title2=document.querySelector(".about-title2")
-let title3=document.querySelector(".about-title3")
-let cont1=document.querySelector(".about-content1")
-let cont2=document.querySelector(".about-content2")
-let cont3=document.querySelector(".about-content3")
+const tabButtons = document.querySelectorAll(".about-titles [role='tab']");
+const tabPanels = document.querySelectorAll(".about-content [role='tabpanel']");
 
-title2.addEventListener("click", ()=>{
-    title2.classList.add("active-title")
-    title1.classList.remove("active-title")
-    title3.classList.remove("active-title")
-    cont2.classList.remove("hide");
-    cont1.classList.add("hide");
-    cont3.classList.add("hide");
-});
-title3.addEventListener("click", ()=>{
-    title3.classList.add("active-title")
-    title2.classList.remove("active-title")
-    title1.classList.remove("active-title")
-    cont3.classList.remove("hide");
-    cont1.classList.add("hide");
-    cont2.classList.add("hide");
-});
-title1.addEventListener("click", ()=>{
-    title1.classList.add("active-title")
-    title2.classList.remove("active-title")
-    title3.classList.remove("active-title")
-    cont1.classList.remove("hide");
-    cont2.classList.add("hide");
-    cont3.classList.add("hide");
+tabButtons.forEach((button, index) => {
+    button.addEventListener("click", () => {
+        tabButtons.forEach((tab, tabIndex) => {
+            const isSelected = tabIndex === index;
+            tab.classList.toggle("active-title", isSelected);
+            tab.setAttribute("aria-selected", String(isSelected));
+        });
+        tabPanels.forEach((panel, panelIndex) => {
+            panel.classList.toggle("hide", panelIndex !== index);
+        });
+    });
 });
 
 
@@ -41,7 +25,37 @@ menu.addEventListener("click",()=>{
 });
 
 closemenu.addEventListener("click",()=>{
-    navl.style.right="-100px";
+    navl.style.right="-280px";
 });
 
+navl.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+        navl.style.right = "-280px";
+    });
+});
 
+const revealElements = document.querySelectorAll(
+    ".about .col1, .about .col2, .experience-section .eyebrow, .experience-section .section-title, " +
+    ".experience-card, .portfolio-section .eyebrow, .portfolio-section .section-title, .project-card, " +
+    ".certifications-section .eyebrow, .certifications-section .section-title, .certification-card, " +
+    ".contact-left, .contact-right"
+);
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+if ("IntersectionObserver" in window && !prefersReducedMotion) {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.12 });
+
+    revealElements.forEach((element) => {
+        element.classList.add("scroll-reveal");
+        revealObserver.observe(element);
+    });
+
+    document.documentElement.classList.add("reveal-ready");
+}

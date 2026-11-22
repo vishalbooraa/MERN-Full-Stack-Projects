@@ -53,6 +53,7 @@ Also update the contact form:
 npm start
 ```
 Server will run on `http://localhost:5000`
+If you open the portfolio with VS Code Live Server, keep this backend running; the contact form sends local API requests to port `5000`.
 
 ### 7. Test Contact Form
 - Fill out the form and submit

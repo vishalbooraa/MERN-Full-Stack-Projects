@@ -1,4 +1,9 @@
 // Contact form handler
+const isLocalDevelopment = ['localhost', '127.0.0.1'].includes(window.location.hostname);
+const apiBaseUrl = isLocalDevelopment && window.location.port !== '5000'
+  ? 'http://localhost:5000'
+  : '';
+
 document.getElementById('contactForm').addEventListener('submit', async (e) => {
   e.preventDefault();
 
@@ -8,7 +13,7 @@ document.getElementById('contactForm').addEventListener('submit', async (e) => {
   const responseDiv = document.getElementById('responseMessage');
 
   try {
-    const response = await fetch('/api/contact', {
+    const response = await fetch(`${apiBaseUrl}/api/contact`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json'
@@ -28,7 +33,10 @@ document.getElementById('contactForm').addEventListener('submit', async (e) => {
     }
   } catch (error) {
     responseDiv.style.color = '#ef4444';
-    responseDiv.innerHTML = '<strong>✗ Error:</strong> Server not running. Please try again later.';
+    const message = isLocalDevelopment
+      ? 'Could not reach the contact server. Start it from the Portfolio folder with "npm start", then try again.'
+      : 'Could not reach the contact server. Please try again later.';
+    responseDiv.textContent = `✗ Error: ${message}`;
   }
 
   responseDiv.style.display = 'block';
