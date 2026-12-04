@@ -66,7 +66,9 @@ window.matchMedia("(min-width: 933px)").addEventListener("change", (event) => {
 
 const revealElements = document.querySelectorAll(
     ".about .col1, .about .col2, .experience-section .eyebrow, .experience-section .section-title, " +
+    ".services-section .eyebrow, .services-section .section-title, .service-card, " +
     ".experience-card, .portfolio-section .eyebrow, .portfolio-section .section-title, .project-card, " +
+    ".process-section .eyebrow, .process-section .section-title, .process-card, " +
     ".certifications-section .eyebrow, .certifications-section .section-title, .certification-card, " +
     ".contact-left, .contact-right"
 );

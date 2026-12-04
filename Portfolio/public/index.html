@@ -3,8 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Vishal Boora is a software developer building production applications with React, TypeScript, FastAPI, Node.js, and modern cloud technologies.">
-    <title>Vishal Boora — Software Developer</title>
+    <meta name="description" content="Vishal Boora is a Full-Stack Developer specializing in MERN, React, Next.js, Python, FastAPI, AI integrations and business automation. Explore projects and development services.">
+    <meta property="og:title" content="Vishal Boora | Full-Stack Developer">
+    <meta property="og:description" content="Full-Stack Developer building web applications, APIs, AI-powered features and business automation solutions.">
+    <meta property="og:type" content="website">
+    <title>Vishal Boora | Full-Stack Developer</title>
     <link href="style.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" rel="stylesheet">
@@ -27,9 +30,10 @@
                     </li>
                     <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
                     <li><a href="#experience">Experience</a></li>
                     <li><a href="#portfolio">Projects</a></li>
-                    <li><a href="#certifications">Certifications</a></li>
+                    <li><a href="#how-i-work">How I Work</a></li>
                     <li><a href="#contact">Contact</a></li>
                     <li class="nav-drawer-footer">
                         <span>Have a project in mind?</span>
@@ -42,7 +46,7 @@
     <header class="header" id="home">
         <div class="container">
             <div class="hero-topline">
-                <p class="hero-role">Software Developer · Browser Automation · CRM Integrations</p>
+                <p class="hero-role">Full-Stack Developer</p>
                 <div class="hero-contact-cta">
                     <span>Have a project in mind?</span>
                     <a href="#contact">Let's talk <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
@@ -50,15 +54,22 @@
             </div>
             <div class="hero">
                 <div class="hero-text">
-                    <h1>Automating workflows.<br><span>Building useful software.</span></h1>
-                    <p class="hero-summary">I'm Vishal, building web-scraping and browser-automation tools and connecting CRM platforms. Previously, I contributed to production ERP applications using React, TypeScript, and FastAPI.</p>
+                    <h1>Building Full-Stack Applications<br><span>&amp; AI-Powered Solutions.</span></h1>
+                    <p class="hero-summary">I'm Vishal, a Full-Stack Developer specializing in MERN, React, Next.js and Python/FastAPI. I build scalable web applications, backend APIs, intelligent AI integrations and business automation solutions.</p>
+                    <ul class="hero-skills" aria-label="Specialties">
+                        <li>MERN Stack</li>
+                        <li>React &amp; Next.js</li>
+                        <li>Python &amp; FastAPI</li>
+                        <li>AI / LLM Integration</li>
+                        <li>Automation</li>
+                    </ul>
                     <div class="hero-actions">
                         <a class="button-link" href="#portfolio">Explore my work</a>
                         <a class="text-link" href="https://www.linkedin.com/in/vishal-boora/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                     </div>
                 </div>
                 <div class="hero-img">
-                    <img src="Vishal.png" alt="Portrait of Vishal Boora">
+                    <img src="hero-portrait.webp" alt="Portrait of Vishal Boora" width="1840" height="1788" fetchpriority="high" decoding="async">
                 </div>
             </div>
         </div>
@@ -69,12 +80,24 @@
             <div class="container">
                 <div class="row">
                     <div class="col1">
-                        <img src="user..png" alt="Vishal Boora">
+                        <img src="about-portrait.webp" alt="Portrait of Vishal Boora" width="967" height="1627" loading="lazy" decoding="async">
                     </div>
                     <div class="col2">
                         <p class="eyebrow">A little about me</p>
-                        <h2 class="about-text">Software Developer</h2>
-                        <p class="about-summary">I'm a Software Developer at Ispier Tech, building web-scraping tools with browser automation and connecting CRM platforms through automated workflows. Previously, I contributed to production ERP applications using React, TypeScript, FastAPI, and Python. I enjoy turning business requirements into reliable software, solving problems across the stack, and continuously growing as a developer—especially in automation, backend systems, and AI/ML.</p>
+                        <h2 class="about-text">Full-Stack Developer</h2>
+                        <div class="about-copy">
+                            <p>I'm Vishal, a Full-Stack Developer passionate about building practical web applications and solving real-world problems through technology.</p>
+                            <p>My development experience spans MERN stack applications, React and Next.js frontends, Python/FastAPI backends, database-driven systems and AI integrations.</p>
+                            <p>I've built personal projects and gained professional experience working on production ERP functionality and internal business applications.</p>
+                            <p>I enjoy understanding complex requirements, designing solutions, debugging problems and building maintainable software.</p>
+                            <p>I'm currently exploring freelance opportunities where I can contribute to meaningful projects, collaborate with clients and continue growing as a developer.</p>
+                        </div>
+                        <ul class="about-focus" aria-label="Areas of focus">
+                            <li>MERN &amp; Next.js</li>
+                            <li>Python &amp; FastAPI</li>
+                            <li>AI integrations</li>
+                            <li>Workflow automation</li>
+                        </ul>
                         <div class="about-titles" role="tablist" aria-label="About details">
                             <button type="button" class="about-title1 active-title" role="tab" aria-selected="true">Skills</button>
                             <button type="button" class="about-title2" role="tab" aria-selected="false">Experience</button>
@@ -95,8 +118,8 @@
                             </div>
                             <div class="about-content2 hide" role="tabpanel">
                                 <ul class="detail-list">
-                                    <li><span>Software Developer · Ispier Tech Private Limited</span><br>On-site · Kurukshetra · Oct 2026 – Present<br>Building web-scraping tools with browser automation and automating integrations between CRM platforms.</li>
-                                    <li><span>Software Developer · Innovative Soch</span><br>On-site · Panipat · Jun 2026 – Oct 2026<br>Contributed to a production ERP with React and TypeScript, FastAPI, and Python. Developed an export workflow, tested and integrated Saral GST and Freight Tiger APIs, and investigated production issues for workflows serving 100+ concurrent users.<br><strong>Technologies:</strong> FastAPI, Redis, PostgreSQL, Alembic, SQLAlchemy, AWS RDS, AWS S3, React, TypeScript, Postman</li>
+                                    <li><span>Software Developer · Ispier Tech Private Limited</span><br>On-site · Kurukshetra · Oct 2026 – Present<br>Developing internal business applications and tools across frontend, backend, database and automation workflows.<br><strong>Technologies:</strong> Next.js, FastAPI, PostgreSQL, Docker</li>
+                                    <li><span>Software Developer · Innovative Soch</span><br>On-site · Panipat · Jun 2026 – Oct 2026<br>Contributed to production ERP functionality, backend APIs, database operations and third-party integrations.<br><strong>Technologies:</strong> React, TypeScript, Python, FastAPI, PostgreSQL, Redis</li>
                                     <li><span>Full Stack Developer Intern · TechnoHacks</span><br>Remote · Jul 2025 – Aug 2025<br>Built secure authentication and REST APIs with Node.js, Express.js, MongoDB, and JWT. Implemented CRUD operations, worked with client–server architecture, and tested APIs using Postman.</li>
                                 </ul>
                             </div>
@@ -108,6 +131,68 @@
                             </div>
                         </div>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-section" id="services">
+            <div class="container">
+                <p class="eyebrow">Ways I can help</p>
+                <h2 class="section-title">Services</h2>
+                <p class="section-intro">Practical development support for turning product ideas and business needs into reliable software.</p>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+                        <h3>Full-Stack Web Development</h3>
+                        <p>Building responsive, scalable and feature-rich web applications using modern JavaScript technologies.</p>
+                        <ul class="service-tags" aria-label="Technologies">
+                            <li>React.js</li><li>Next.js</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li>
+                        </ul>
+                        <p class="service-example-label">Typical work</p>
+                        <ul class="service-examples" aria-label="Example deliverables">
+                            <li>Full-stack web applications</li><li>Admin dashboards</li><li>Authentication systems</li><li>Frontend and backend integration</li>
+                        </ul>
+                    </article>
+                    <article class="service-card">
+                        <i class="fa-solid fa-server" aria-hidden="true"></i>
+                        <h3>Backend &amp; API Development</h3>
+                        <p>Developing reliable backend systems, REST APIs and database-driven applications.</p>
+                        <ul class="service-tags" aria-label="Technologies">
+                            <li>Python</li><li>FastAPI</li><li>Node.js</li><li>PostgreSQL</li><li>MongoDB</li><li>SQLAlchemy</li>
+                        </ul>
+                        <p class="service-example-label">Typical work</p>
+                        <ul class="service-examples" aria-label="Example deliverables">
+                            <li>REST API development</li><li>API integration</li><li>Database design and integration</li><li>Authentication and backend improvements</li>
+                        </ul>
+                    </article>
+                    <article class="service-card">
+                        <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+                        <h3>AI-Powered Applications</h3>
+                        <p>Integrating AI capabilities into applications to create smarter and more useful user experiences.</p>
+                        <ul class="service-tags" aria-label="Technologies">
+                            <li>LLM APIs</li><li>RAG</li><li>Python</li><li>FastAPI</li>
+                        </ul>
+                        <p class="service-example-label">Typical work</p>
+                        <ul class="service-examples" aria-label="Example deliverables">
+                            <li>AI chatbot integration</li><li>RAG-based applications</li><li>LLM API integration</li><li>AI-powered application features</li>
+                        </ul>
+                    </article>
+                    <article class="service-card">
+                        <i class="fa-solid fa-gears" aria-hidden="true"></i>
+                        <h3>Business Automation</h3>
+                        <p>Automating repetitive business workflows and connecting applications through APIs and automation tools.</p>
+                        <ul class="service-tags" aria-label="Technologies">
+                            <li>n8n</li><li>Python</li><li>REST APIs</li><li>SeleniumBase</li>
+                        </ul>
+                        <p class="service-example-label">Typical work</p>
+                        <ul class="service-examples" aria-label="Example deliverables">
+                            <li>Workflow automation</li><li>API integrations</li><li>CRM automation</li><li>Authorized browser automation</li>
+                        </ul>
+                    </article>
+                </div>
+                <div class="section-cta">
+                    <p>Have a project in mind? Let's discuss it.</p>
+                    <a class="button-link" href="#contact">Let's discuss your project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
                 </div>
             </div>
         </section>
@@ -125,11 +210,15 @@
                             </div>
                             <span class="date">Oct 2026 – Present</span>
                         </div>
+                        <p class="experience-summary">Working on internal business applications and development tools involving modern frontend technologies, Python backend services, database integrations and automation.</p>
                         <ul>
-                            <li>Build web-scraping tools using browser automation.</li>
-                            <li>Connect CRM software platforms through automated workflows.</li>
+                            <li>Develop Next.js frontend features and FastAPI backend services.</li>
+                            <li>Work with WebSocket functionality, SQLAlchemy, Alembic and PostgreSQL operations.</li>
+                            <li>Contribute to browser automation, data processing, Docker and GitHub Actions workflows.</li>
                         </ul>
-                        <p class="tech-line"><strong>Focus:</strong> Web scraping, browser automation, CRM integration</p>
+                        <ul class="tech-tags" aria-label="Technologies">
+                            <li>Next.js</li><li>FastAPI</li><li>WebSockets</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Alembic</li><li>Docker</li><li>GitHub Actions</li>
+                        </ul>
                     </article>
                     <article class="experience-card">
                         <div class="experience-heading">
@@ -139,13 +228,15 @@
                             </div>
                             <span class="date">Jun 2026 – Oct 2026</span>
                         </div>
+                        <p class="experience-summary">Worked on production ERP functionality and business workflows, contributing to frontend development, backend APIs, database operations and third-party integrations.</p>
                         <ul>
-                            <li>Contribute to production ERP workflows and backend functionality using React, TypeScript, FastAPI, and Python.</li>
-                            <li>Developed an export workflow by translating business requirements into application features.</li>
-                            <li>Tested and integrated Saral GST and Freight Tiger APIs for GST and logistics workflows.</li>
-                            <li>Investigate issues and test workflows in a production environment supporting 100+ concurrent users.</li>
+                            <li>Contributed to ERP frontend and backend features using React.js, TypeScript, Python and FastAPI.</li>
+                            <li>Worked with PostgreSQL and Redis for database operations.</li>
+                            <li>Integrated third-party REST APIs into business workflows.</li>
                         </ul>
-                        <p class="tech-line"><strong>Stack:</strong> FastAPI, Redis, PostgreSQL, SQLAlchemy, Alembic, AWS, React, TypeScript</p>
+                        <ul class="tech-tags" aria-label="Technologies">
+                            <li>React.js</li><li>TypeScript</li><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>REST APIs</li>
+                        </ul>
                     </article>
                     <article class="experience-card">
                         <div class="experience-heading">
@@ -242,6 +333,39 @@
                         </div>
                     </article>
                 </div>
+                <div class="section-cta">
+                    <p>Have a project idea you'd like to bring to life?</p>
+                    <a class="button-link" href="#contact">Let's talk about it <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="process-section" id="how-i-work">
+            <div class="container">
+                <p class="eyebrow">A clear path from idea to delivery</p>
+                <h2 class="section-title">How I Work</h2>
+                <div class="process-grid">
+                    <article class="process-card">
+                        <span class="process-number">01</span>
+                        <h3>Understand Requirements</h3>
+                        <p>Understand your business goals, requirements, expected features and project deliverables.</p>
+                    </article>
+                    <article class="process-card">
+                        <span class="process-number">02</span>
+                        <h3>Plan the Solution</h3>
+                        <p>Choose the appropriate technologies, define the architecture and break the project into manageable milestones.</p>
+                    </article>
+                    <article class="process-card">
+                        <span class="process-number">03</span>
+                        <h3>Develop &amp; Test</h3>
+                        <p>Build the application, integrate APIs, implement features and test functionality to ensure reliability.</p>
+                    </article>
+                    <article class="process-card">
+                        <span class="process-number">04</span>
+                        <h3>Deploy &amp; Handover</h3>
+                        <p>Deploy the application and provide the agreed documentation and project handover.</p>
+                    </article>
+                </div>
             </div>
         </section>
 
@@ -274,8 +398,10 @@
             <div class="container">
                 <div class="row">
                     <div class="contact-left">
-                        <p class="eyebrow">Let's talk</p>
-                        <h2>Get in touch</h2>
+                        <p class="eyebrow">Let's build something useful</p>
+                        <h2>Have a project in mind?</h2>
+                        <p class="contact-intro">Let's discuss your requirements and explore how I can help turn your idea into a working solution.</p>
+                        <a class="button-link contact-start" href="#name">Start a Project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
                         <p><i class="fa-sharp fa-solid fa-paper-plane" aria-hidden="true"></i><a href="mailto:vishalboora382@gmail.com">vishalboora382@gmail.com</a></p>
                         <p><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+919050226303">+91 90502 26303</a></p>
                         <div class="social-icon">
@@ -287,20 +413,26 @@
                     <div class="contact-right">
                         <form id="contactForm">
                             <label for="name">Name</label>
-                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                            <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" maxlength="100" required>
                             <label for="email">Email</label>
-                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
                             <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="6" placeholder="How can I help?"></textarea>
-                            <button type="submit" class="btn3">Send message <i class="fa-solid fa-arrow-right"></i></button>
-                            <div id="responseMessage" role="status" aria-live="polite" style="margin-top: 15px; display: none; font-size: 14px;"></div>
+                            <textarea id="message" name="message" rows="6" placeholder="How can I help?" maxlength="5000" required></textarea>
+                            <button type="submit" class="btn3">Start a Project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                            <div id="responseMessage" role="status" aria-live="polite" aria-atomic="true" style="margin-top: 15px; display: none; font-size: 14px;"></div>
                         </form>
                     </div>
                 </div>
             </div>
         </section>
     </main>
-    <footer class="site-footer"><p>© 2026 Vishal Boora · Built with curiosity and code.</p></footer>
+    <footer class="site-footer">
+        <div class="footer-cta">
+            <p>Have a project in mind?</p>
+            <a href="#contact">Let's discuss it <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <p>© 2026 Vishal Boora · Built with curiosity and code.</p>
+    </footer>
     <script src="script.js"></script>
     <script src="contact-handler.js"></script>
 </body>
